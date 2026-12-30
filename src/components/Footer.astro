@@ -8,12 +8,11 @@ import EmailIcon from '../content/email.svg';
 interface Props {
   socialsTitleText: string;
   discordTooltipText: string;
-  linkedinFutureText: string;
   emailTooltipText: string;
   emailSubjectText: string;
 }
 
-const { socialsTitleText, discordTooltipText, linkedinFutureText, emailTooltipText, emailSubjectText } = Astro.props;
+const { socialsTitleText, discordTooltipText, emailTooltipText, emailSubjectText } = Astro.props;
 ---
 
 <footer class="socials-section">
@@ -35,10 +34,10 @@ const { socialsTitleText, discordTooltipText, linkedinFutureText, emailTooltipTe
       <span class="social-label" id="discord-label">Discord</span>
     </button>
 
-    <div class="social-btn linkedin-btn disabled-btn" title={linkedinFutureText}>
+    <a href="https://www.linkedin.com/in/adri%C3%A0-ballesteros-92377b458/" class="social-btn linkedin-btn" target="_blank" rel="noopener noreferrer">
       <LinkedinIcon class="social-svg" />
-      <span class="social-label">{linkedinFutureText}</span>
-    </div>
+      <span class="social-label">LinkedIn</span>
+    </a>
 
     <a href={`mailto:adriabama06@gmail.com?subject=${encodeURIComponent(emailSubjectText)}`} class="social-btn email-btn" title={emailTooltipText}>
       <EmailIcon class="social-svg" />
@@ -178,27 +177,16 @@ const { socialsTitleText, discordTooltipText, linkedinFutureText, emailTooltipTe
     color: #10b981;
   }
 
+  .linkedin-btn:hover {
+    background: rgba(10, 102, 194, 0.05);
+    border-color: #0a66c2;
+    box-shadow: 0 10px 20px rgba(10, 102, 194, 0.08);
+  }
+
   .email-btn:hover {
     background: rgba(14, 165, 233, 0.05);
     border-color: #0ea5e9;
     box-shadow: 0 10px 20px rgba(14, 165, 233, 0.08);
-  }
-
-  .disabled-btn {
-    opacity: 0.4;
-    cursor: not-allowed;
-    pointer-events: auto;
-  }
-
-  .disabled-btn:hover {
-    transform: none;
-    color: var(--text-muted);
-    background: rgba(255, 255, 255, 0.02);
-    border-color: var(--border-color);
-  }
-
-  .disabled-btn:hover .social-svg {
-    transform: none;
   }
 
   @media (max-width: 600px) {

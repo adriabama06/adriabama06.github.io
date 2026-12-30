@@ -15,7 +15,6 @@ export const translations: Record<Lang, {
   futureText: string;
   socialsTitle: string;
   discordTooltip: string;
-  linkedinFuture: string;
   emailTooltip: string;
   hintText: string;
   navHome: string;
@@ -148,7 +147,6 @@ export const translations: Record<Lang, {
     futureText: "...Y mucho más en el futuro",
     socialsTitle: "Conecta Conmigo",
     discordTooltip: "adriabama06 (Click para copiar)",
-    linkedinFuture: "LinkedIn (Próximamente)",
     emailTooltip: "Enviarme un correo",
     hintText: "Click para ir al enlace • Ctrl+Click para pestaña nueva",
     navHome: "Inicio",
@@ -281,7 +279,6 @@ export const translations: Record<Lang, {
     futureText: "...And much more in the future",
     socialsTitle: "Connect With Me",
     discordTooltip: "adriabama06 (Click to copy)",
-    linkedinFuture: "LinkedIn (Coming soon)",
     emailTooltip: "Send me an email",
     hintText: "Click to open • Ctrl+Click to open in a new tab",
     navHome: "Home",
@@ -414,7 +411,6 @@ export const translations: Record<Lang, {
     futureText: "...I molt més en el futur",
     socialsTitle: "Connecta Amb Mi",
     discordTooltip: "adriabama06 (Fes clic per copiar)",
-    linkedinFuture: "LinkedIn (Properament)",
     emailTooltip: "Enviar-me un correu",
     hintText: "Fes clic per anar a l'enllaç • Ctrl+Clic per a nova pestanya",
     navHome: "Inici",
