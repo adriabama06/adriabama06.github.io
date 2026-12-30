@@ -90,6 +90,17 @@ export const repos: Repo[] = [
     }
   },
   {
+    title: "libabmp-rs",
+    url: "https://github.com/adriabama06/libabmp-rs",
+    image: "/images/repos/libabmp.avif",
+    tags: ["Rust", "BMP", "Library", "Cargo"],
+    descriptions: {
+      es: "Reescritura completa en Rust de libabmp, mi biblioteca para leer y escribir archivos BMP desde cero sin dependencias externas.",
+      en: "A from-scratch Rust rewrite of libabmp, my library for reading and writing BMP files without external dependencies.",
+      ca: "Reescriptura completa en Rust de libabmp, la meva biblioteca per llegir i escriure fitxers BMP des de zero sense dependències externes."
+    }
+  },
+  {
     title: "bitmap-color-invert-test",
     url: "https://github.com/adriabama06/bitmap-color-invert-test",
     image: "/images/repos/bitmap-color-invert-test.avif",
@@ -98,6 +109,17 @@ export const repos: Repo[] = [
       es: "Aprovechando lo que aprendí sobre los archivos Bitmap, hice un código en varios lenguajes de programación para invertir los colores de una imagen Bitmap.",
       en: "Taking advantage of what I learned about Bitmap files, I wrote code in several programming languages to invert the colors of a Bitmap image.",
       ca: "Aprofitant el que vaig aprendre sobre els fitxers Bitmap, vaig fer un codi en diversos llenguatges de programacio per invertir els colors d'una imatge Bitmap."
+    }
+  },
+  {
+    title: "internet-lore",
+    url: "https://github.com/adriabama06/internet-lore",
+    image: "/images/repos/internet-lore.avif",
+    tags: ["JavaScript", "Vite", "Cytoscape", "Data Visualization", "Open Source"],
+    descriptions: {
+      es: "Proyecto para crear un mapa interactivo que relaciona todo lo notable y famoso de internet, ordenado por año y conectado por nodos, para preservar y explorar la historia y las conexiones de la cultura de internet.",
+      en: "A project to create an interactive map connecting everything noteworthy and famous on the internet, ordered by year and linked through nodes, preserving and exploring internet history and lore.",
+      ca: "Projecte per crear un mapa interactiu que relaciona tot el que és notable i famós d'Internet, ordenat per any i connectat per nodes, per preservar i explorar la història i les connexions de la cultura d'Internet."
     }
   },
   {
@@ -142,6 +164,17 @@ export const repos: Repo[] = [
       es: "Sistema de 3 bots que transfiere automáticamente el contenido de cofres entre bases a cualquier distancia mediante stasis chambers coordinadas.",
       en: "3-bot system that automatically transfers chest contents between bases over any distance using coordinated stasis chambers.",
       ca: "Sistema de 3 bots que transfereix automàticament el contingut de cofres entre bases a qualsevol distància mitjançant stasis chambers coordinades."
+    }
+  },
+  {
+    title: "the-towers-pumpkinmc",
+    url: "https://github.com/adriabama06/the-towers-pumpkinmc",
+    image: "/images/repos/the-towers-pumpkinmc.avif",
+    tags: ["Rust", "Minecraft", "PumpkinMC", "Plugin", "WebAssembly"],
+    descriptions: {
+      es: "Reescritura desde cero del clásico minijuego de Minecraft The Towers para versiones modernas, implementado como plugin en Rust para PumpkinMC.",
+      en: "A from-scratch rewrite of the classic Minecraft minigame The Towers for modern versions, implemented as a Rust plugin for PumpkinMC.",
+      ca: "Reescriptura des de zero del clàssic minijoc de Minecraft The Towers per a versions modernes, implementat com a plugin en Rust per a PumpkinMC."
     }
   }
 ];
